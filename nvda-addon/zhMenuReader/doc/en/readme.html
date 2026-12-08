@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Generals Zero Hour Menu Reader</title></head>
+<body>
+<h1>Generals Zero Hour Menu Reader</h1>
+<p>Reads the menus of Command and Conquer Generals Zero Hour with the Windows text recognition built into NVDA. It works with Generals Online (GeneralsOnlineZH_60.exe), the community builds and the original game.</p>
+<p>It only looks at the screen and moves and clicks the mouse. It does not change any game files, inject anything into the game or read its memory, so Easy Anti-Cheat is not affected.</p>
+
+<h2>Menu mode</h2>
+<p>When the game starts, the add-on waits for the main menu and turns menu mode on by itself. While menu mode is on:</p>
+<ul>
+<li><strong>Up and Down arrows</strong>: previous and next piece of text on the screen. The mouse moves onto it.</li>
+<li><strong>Home and End</strong>: first and last piece of text.</li>
+<li><strong>Enter or Space</strong>: click the current text, then read the screen again.</li>
+<li><strong>Shift+Enter</strong>: send Enter to the game, for chat and text boxes.</li>
+<li><strong>Escape</strong>: send Escape to the game, then read the screen again.</li>
+<li><strong>NVDA+Shift+R</strong>: read the screen now and turn menu mode on.</li>
+<li><strong>NVDA+Shift+M</strong>: turn menu mode off or on. Turn it off before playing a match, so the arrow keys and Enter reach the game.</li>
+</ul>
+<p>While menu mode is on, the screen is read again every 2 seconds and "New screen" is announced when most of the text changes. The beep when pressing Enter means the click was sent.</p>
+
+<h2>Limits</h2>
+<ul>
+<li>Only text is found. Buttons that are pictures without words, and the state of check boxes and sliders, are not read.</li>
+<li>Text recognition can misread stylized letters.</li>
+<li>Several words on one line far apart are treated as separate buttons; words close together may be joined.</li>
+</ul>
+</body>
+</html>
